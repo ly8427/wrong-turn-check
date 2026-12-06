@@ -1,0 +1,8 @@
+# 测试与运行期记录一律不入库：原始记录里可能出现凭据与本机信息
+_tmp_audit/
+cases/
+raw/
+board/
+*.jsonl
+log.md
+__pycache__/
