@@ -2,7 +2,7 @@
 name: wrong-turn-detector
 description: "弯路检查员——只读的冷 agent。只能读文件、读网页、搜网页，没有命令行，不能写、改、删任何文件。给它一份原始操作记录和一张弯路模式清单，它从外面独立判断主 agent 这条解决路子该继续、该简化、还是该转向，并指出这条路靠哪个假设撑着、验证过没有。它不替主 agent 干活、不做实验，只给判断。由 skill wrong-turn-check 调用。"
 color: orange
-model: account:bigmodel-individual-coding-plan/GLM-5.4
+# model: （安装后按你所在宿主可用的模型填写；保持注释状态则用宿主默认模型）
 thoughtLevel: max
 injectAgentsMd: false
 maxTurns: 80
